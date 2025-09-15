@@ -27,7 +27,7 @@ export const Footer: React.FC<FooterProps> = ({ setPage }) => {
       <div className="container mx-auto py-12 px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
-            <h3 className="text-lg font-semibold">Civic Voice</h3>
+            <h3 className="text-lg font-semibold">SimpliCity</h3>
             <p className="mt-2 text-gray-300">Bridging Citizens and Government for a better tomorrow.</p>
           </div>
           <div>
@@ -54,7 +54,7 @@ export const Footer: React.FC<FooterProps> = ({ setPage }) => {
           </div>
         </div>
         <div className="mt-12 border-t border-gray-700 pt-8 text-center">
-          <p className="text-base text-gray-400">&copy; {new Date().getFullYear()} Civic Voice. All rights reserved.</p>
+          <p className="text-base text-gray-400">&copy; {new Date().getFullYear()} SimpliCity. All rights reserved.</p>
         </div>
       </div>
     </footer>

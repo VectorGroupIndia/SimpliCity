@@ -6,14 +6,14 @@ export const AboutPage: React.FC = () => {
     <div className="bg-white py-16 sm:py-24">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto text-center">
-          <h1 className="text-4xl font-bold tracking-tight text-brand-dark sm:text-5xl">About Civic Voice</h1>
+          <h1 className="text-4xl font-bold tracking-tight text-brand-dark sm:text-5xl">About SimpliCity</h1>
           <p className="mt-6 text-xl text-gray-600">
             Our mission is to foster a more collaborative, transparent, and responsive relationship between citizens and their government.
           </p>
         </div>
         <div className="mt-16 max-w-5xl mx-auto text-lg text-gray-700 space-y-8">
           <p>
-            Civic Voice was born from a simple yet powerful idea: that every citizen's voice matters and should be heard. In today's digital age, the channels for communication between the public and government bodies are often fragmented, inefficient, or opaque. This leads to a trust deficit, where citizens feel ignored and officials are overwhelmed with unstructured feedback.
+            SimpliCity was born from a simple yet powerful idea: that every citizen's voice matters and should be heard. In today's digital age, the channels for communication between the public and government bodies are often fragmented, inefficient, or opaque. This leads to a trust deficit, where citizens feel ignored and officials are overwhelmed with unstructured feedback.
           </p>
           <p>
             We are building a product to solve this core problem. Our platform provides an accessible, trustworthy, and effective communication channel. For citizens, it offers a simple way to report local issues, share ideas, and track the impact of their engagement. For government officials, it provides a powerful suite of tools to gather, analyze, and act on public input, turning raw data into actionable insights.
@@ -28,7 +28,7 @@ export const AboutPage: React.FC = () => {
             </ul>
           </div>
           <p>
-            Whether you are a citizen wanting to improve your neighborhood, an NGO advocating for systemic change, or a government official dedicated to public service, Civic Voice is your platform for collaborative governance. Join us in building smarter, more responsive, and more engaged communities.
+            Whether you are a citizen wanting to improve your neighborhood, an NGO advocating for systemic change, or a government official dedicated to public service, SimpliCity is your platform for collaborative governance. Join us in building smarter, more responsive, and more engaged communities.
           </p>
         </div>
       </div>

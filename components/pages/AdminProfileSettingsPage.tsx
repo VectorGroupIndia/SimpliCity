@@ -30,7 +30,7 @@ export const AdminProfileSettingsPage: React.FC<AdminProfileSettingsPageProps> =
     const { user } = authContext || {};
 
     // --- Settings State ---
-    const [platformName, setPlatformName] = useState('Civic Voice');
+    const [platformName, setPlatformName] = useState('SimpliCity');
     const [maintenanceMode, setMaintenanceMode] = useState(false);
     const [enableRegistrations, setEnableRegistrations] = useState(true);
     const [emailOnHighPriority, setEmailOnHighPriority] = useState(true);

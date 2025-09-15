@@ -232,7 +232,7 @@ export const MOCK_AUDIT_LOGS: AuditLogEntry[] = [
      {
         id: 'al5',
         action: 'Platform Setting Changed',
-        details: 'Set Platform Name to "Civic Voice Bangalore".',
+        details: 'Set Platform Name to "SimpliCity Bangalore".',
         adminId: 'u4',
         adminName: 'Admin User',
         timestamp: '2024-07-26T09:00:00Z'
@@ -333,7 +333,7 @@ export const LOCALITY_DATA = [
     }
 ];
 
-// NEW: Data for Escalation Matrix
+// NEW DATA for Escalation Matrix
 export const ESCALATION_MATRIX: EscalationMatrix = {
     'Water': [
         { level: 1, title: 'Junior Engineer', contactPerson: 'Mr. Alok Verma', contactDetails: 'je.water@gov.in', resolutionTimeframe: '5 business days' },
@@ -375,11 +375,11 @@ export const INDIAN_LANGUAGES = [
 export const POLICIES = {
   'ip-policy': {
     title: 'Intellectual Property Policy',
-    content: 'This document outlines the intellectual property rights related to content submitted on the Civic Voice platform. User-generated content remains the property of the user, but you grant Civic Voice a license to use it for platform purposes...'
+    content: 'This document outlines the intellectual property rights related to content submitted on the SimpliCity platform. User-generated content remains the property of the user, but you grant SimpliCity a license to use it for platform purposes...'
   },
   'terms-conditions': {
     title: 'Terms and Conditions',
-    content: 'By using Civic Voice, you agree to these terms and conditions. This includes rules of conduct, platform usage guidelines, and limitations of liability. Please read carefully...'
+    content: 'By using SimpliCity, you agree to these terms and conditions. This includes rules of conduct, platform usage guidelines, and limitations of liability. Please read carefully...'
   },
   'privacy-policy': {
     title: 'Privacy Policy',
@@ -391,7 +391,7 @@ export const POLICIES = {
   },
   'how-to-use': {
     title: 'How to Use This Platform',
-    content: 'A step-by-step guide to using Civic Voice. Learn how to sign up, submit an issue, track its progress, and engage with your community to make a collective impact...'
+    content: 'A step-by-step guide to using SimpliCity. Learn how to sign up, submit an issue, track its progress, and engage with your community to make a collective impact...'
   },
 };
 
